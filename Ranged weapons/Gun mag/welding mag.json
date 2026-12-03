@@ -14,6 +14,7 @@
     "color": "brown",
     "ammo_type": "weldgas",
     "capacity": 440,
+	"count": 440,
     "reliability": 10,
     "flags": [ "NO_UNLOAD", "NO_RELOAD" ]
   }
