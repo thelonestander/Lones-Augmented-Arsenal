@@ -19,7 +19,9 @@
       { "item": "x_12_pistol", "prob": 5 },
       { "item": "x_12_shot_mag", "prob": 5 },
 	  { "item": "wrist_mounted_9mm", "prob": 5 },
-	  { "item": "nano_suppressor", "prob": 5 }
+	  { "item": "nano_suppressor", "prob": 5 },
+	  { "item": "hk_g80p", "prob": 5 },
+      { "item": "hk_g80pmag", "prob": 5 }
     ]
   },
   {

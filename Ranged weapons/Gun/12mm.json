@@ -1,0 +1,27 @@
+[
+{
+  "id": "hk_g80p",
+  "type": "GUN",
+  "copy-from": "rifle_magnetic",
+  "name": { "str": "H&K G80P rail pistol" },
+  "description": "A compact derivative of the H&K G80 railgun. This handgun uses a highly efficient miniature rail assembly to accelerate ferromagnetic projectiles. Powered by a UPS, it combines excellent penetration with near-silent operation.",
+  "weight": "1360 g",
+  "volume": "900 ml",
+  "price": "12800 USD",
+  "price_postapoc": "80 USD",
+  "material": "steel",
+  "ammo": "12mm",
+  "range": 45,
+  "dispersion": 75,
+  "ups_charges": 1,
+  "loudness": 45,
+  "modes": [
+    [ "DEFAULT", "semi-auto", 1 ],
+    [ "BURST", "burst", 3 ]
+  ],
+  "magazine_well": "50 ml",
+  "magazines": [
+    [ "12mm", [ "hk_g80pmag" ] ]
+  ]
+}
+]

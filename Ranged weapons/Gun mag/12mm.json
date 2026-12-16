@@ -1,0 +1,20 @@
+[
+{
+  "id": "hk_g80pmag",
+  "looks_like": "glockmag",
+  "type": "MAGAZINE",
+  "name": { "str": "H&K G80 compact magazine" },
+  "description": "A compact magazine for the H&K G80P railgun pistol. It can hold up to 10 ferromagnetic projectiles.",
+  "weight": "95 g",
+  "volume": "125 ml",
+  "price": "60 USD",
+  "price_postapoc": "4 USD",
+  "material": "steel",
+  "symbol": "#",
+  "color": "light_gray",
+  "ammo_type": "12mm",
+  "capacity": 10,
+  "reliability": 10,
+  "flags": [ "MAG_COMPACT" ]
+}
+]
