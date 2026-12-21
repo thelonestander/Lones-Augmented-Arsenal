@@ -1,0 +1,22 @@
+[
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun",
+        "volume" : 40,
+        "variant" : "as_knife",
+        "files" : [
+            "Augmented_Arsenal_sounds/ham_misericorde_sounds/ham_cata_stilettoImpact.wav",
+            "Augmented_Arsenal_sounds/ham_misericorde_sounds/ham_cata_stilettoImpact2.wav"
+        ]
+    },
+    {
+        "type": "sound_effect",
+        "id" : "fire_gun_distant",
+        "volume" : 20,
+        "variant" : "as_knife",
+        "files" : [
+            "Augmented_Arsenal_sounds/ham_misericorde_sounds/ham_cata_stilettoImpact.wav",
+            "Augmented_Arsenal_sounds/ham_misericorde_sounds/ham_cata_stilettoImpact2.wav"
+        ]
+    }
+]

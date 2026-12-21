@@ -1,0 +1,26 @@
+[
+  {
+    "type": "item_group",
+    "id": "rare",
+    "subtype": "distribution",
+    "entries": [ { "item": "as_knife", "prob": 1 }, { "item": "as_stiletto", "prob": 8 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "military",
+    "subtype": "distribution",
+    "entries": [ { "item": "as_knife", "prob": 1 }, { "item": "as_stiletto", "prob": 2 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_bank_vault",
+    "//": "Rare guns for bank vaults. No heavy weapons and LMGs.",
+    "items": [ { "item": "as_stiletto", "prob": 9 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_rifle_milspec",
+    "//": "Military specification rifles only ever found at military sites.",
+    "items": [ { "item": "as_knife", "prob": 1 }, { "item": "as_stiletto", "prob": 5 } ]
+  }
+]
