@@ -89,20 +89,22 @@
     "max_charges": 5000,
     "charges_per_use": 20,
     "relic_data": {
-      "passive_effects": [
+  "passive_effects": [
+    {
+      "has": "WIELD",
+      "condition": "ALWAYS",
+      "hit_you_effect": [
         {
-          "has": "WIELD",
-          "condition": "ACTIVE",
-          "hit_you_effect": [
-            {
-              "id": "spell_electrowhip_zap",
-              "message": "Sparks leap from your weapon.",
-              "npc_message": "Sparks leap from %1$s's weapon."
-            }
-          ]
+          "id": "spell_electrowhip_zap",
+          "hit_self": false,
+          "once_in": 1,
+          "message": "Sparks leap from your weapon.",
+          "npc_message": "Sparks leap from %1$s's weapon."
         }
       ]
-    },
+    }
+  ]
+},
     "use_action": [
       {
         "target": "electro_chainwhip_on",
@@ -518,20 +520,22 @@
     "flags": [ "NO_REPAIR", "NONCONDUCTIVE", "SLOW_WIELD", "DURABLE_MELEE", "LEAK_DAM", "UNARMED_WEAPON", "FLAMING" ],
     "techniques": [ "BRUTAL", "AFS_PRESSURE_CRUNCH" ],
     "relic_data": {
-      "passive_effects": [
+  "passive_effects": [
+    {
+      "has": "WIELD",
+      "condition": "ALWAYS",
+      "hit_you_effect": [
         {
-          "has": "WIELD",
-          "condition": "ACTIVE",
-          "hit_you_effect": [
-            {
-              "id": "spell_powerfist_heat",
-              "message": "You feel intense heat from your weapon.",
-              "npc_message": "Flames leap from %1$s's weapon."
-            }
-          ]
+          "id": "spell_powerfist_heat",
+          "hit_self": false,
+          "once_in": 1,
+          "message": "Intense heat radiates from your weapon.",
+          "npc_message": "Flames leap from %1$s's weapon."
         }
       ]
     }
+  ]
+}
   },
 
   {
@@ -553,20 +557,22 @@
     "flags": [ "NO_REPAIR", "NONCONDUCTIVE", "SLOW_WIELD", "DURABLE_MELEE", "LEAK_DAM", "UNARMED_WEAPON", "ACID" ],
     "techniques": [ "BRUTAL", "AFS_PRESSURE_CRUNCH" ],
     "relic_data": {
-      "passive_effects": [
+  "passive_effects": [
+    {
+      "has": "WIELD",
+      "condition": "ALWAYS",
+      "hit_you_effect": [
         {
-          "has": "WIELD",
-          "condition": "ACTIVE",
-          "hit_you_effect": [
-            {
-              "id": "spell_powerfist_acid",
-              "message": "You feel smell sulfur from your weapon.",
-              "npc_message": "Acid drips from %1$s's weapon."
-            }
-          ]
+          "id": "spell_powerfist_acid",
+          "hit_self": false,
+          "once_in": 1,
+          "message": "You smell sulfur from your weapon.",
+          "npc_message": "Acid drips from %1$s's weapon."
         }
       ]
     }
+  ]
+}
   },
     {
     "id": "folding_axe",

@@ -215,16 +215,19 @@
     "turns_per_charge": 18,
     "revert_to": "rm13_bionic_armor",
     "relic_data": {
-      "passive_effects": [
+  "passive_effects": [
+    {
+      "has": "WORN",
+      "condition": "ALWAYS",
+      "values": [
         {
-          "has": "WORN",
-          "condition": "ACTIVE",
-          "values": [
-            { "value": "STRENGTH", "add": 10 }
-          ]
+          "value": "STRENGTH",
+          "add": 10
         }
       ]
-    },
+    }
+  ]
+},
     "use_action": {
       "type": "transform",
       "menu_text": "Turn off",

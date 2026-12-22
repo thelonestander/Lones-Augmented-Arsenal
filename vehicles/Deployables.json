@@ -5,8 +5,8 @@
   "category": "deployables",
   "name": { "str": "folded gyrocopter" },
   "description": "A compact, folded gyrocopter ready to be deployed.",
-  "weight": "30000 g",
-  "volume": "40 L",
+  "weight": "100000 g",
+  "volume": "1000 L",
   "price": "350 USD",
   "price_postapoc": "20 USD",
   "to_hit": -5,
@@ -41,6 +41,52 @@
     "type": "unfold_vehicle",
     "vehicle_name": "solar_charging_cart",
 	"unfold_msg": "You unfold the solar charging cart.",
+	"moves": 500
+  },
+  "flags": [ "ALLOWS_REMOTE_USE", "DESTROY_ON_DECHARGE" ]
+},
+{
+  "id": "folded_mini_boat",
+  "type": "TOOL",
+  "category": "deployables",
+  "name": { "str": "folded miniboat" },
+  "description": "A compact, folded boat. For people that want that weekend sail on the water.",
+  "weight": "105000 g",
+  "volume": "1000 L",
+  "price": "350 USD",
+  "price_postapoc": "20 USD",
+  "to_hit": -5,
+  "bashing": 10,
+  "material": "aluminum",
+  "symbol": "0",
+  "color": "light_gray",
+  "use_action": {
+    "type": "unfold_vehicle",
+    "vehicle_name": "foldable_mini_boat",
+	"unfold_msg": "You unfold the mini boat.",
+	"moves": 500
+  },
+  "flags": [ "ALLOWS_REMOTE_USE", "DESTROY_ON_DECHARGE" ]
+},
+{
+  "id": "folded_mini_bike",
+  "type": "TOOL",
+  "category": "deployables",
+  "name": { "str": "folded mini bike" },
+  "description": "A compact, folded bike. For people that live in boone county.",
+  "weight": "105000 g",
+  "volume": "1000 L",
+  "price": "350 USD",
+  "price_postapoc": "20 USD",
+  "to_hit": -5,
+  "bashing": 10,
+  "material": "aluminum",
+  "symbol": "0",
+  "color": "light_gray",
+  "use_action": {
+    "type": "unfold_vehicle",
+    "vehicle_name": "foldable_mini_bike",
+	"unfold_msg": "You unfold the mini bike.",
 	"moves": 500
   },
   "flags": [ "ALLOWS_REMOTE_USE", "DESTROY_ON_DECHARGE" ]

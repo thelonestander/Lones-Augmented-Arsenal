@@ -928,5 +928,49 @@
         "parts": [ "frame_vertical", "hover_repulsor" ]
       }
     ]
+  },
+  {
+    "id": "foldable_mini_boat",
+    "type": "vehicle",
+    "name": "mini tactical boat",
+    "parts": [
+      {
+        "x": 0,
+        "y": 0,
+        "parts": [ "xlframe_horizontal", "seat", "plastic_boat_hull", "engine_1cyl", "battery_motorbike", "alternator_motorbike" ]
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "parts": [ "xlframe_horizontal", "plastic_boat_hull", "turret_mount", "turret_autoloader", { "part": "m249", "ammo": 50, "ammo_qty": [ 0, 0 ] } ]
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "parts": [ "xlframe_horizontal", "plastic_boat_hull", "tank_medium", "cargo_space_carbon" ]
+      }
+    ]
+  },
+  {
+    "id": "foldable_mini_bike",
+    "type": "vehicle",
+    "name": "Motocross Bike",
+    "parts": [
+      {
+        "x": 1,
+        "y": 0,
+        "parts": [ "frame_vertical_2", "wheel_mount_light_steerable", "wheel_motorbike_or", "turret_mount", "turret_autoloader", { "part": "m249", "ammo": 50, "ammo_qty": [ 0, 0 ] } ]
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "parts": [ "frame_vertical", { "part": "tank_small", "fuel": "gasoline" }, "saddle_motor", "controls", "battery_motorbike_small", "engine_1cyl_large", "alternator_motorbike" ]
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "parts": [ "xlframe_vertical", "muffler", "wheel_mount_light", "wheel_motorbike_or_rear", "cargo_space_carbon" ]
+      }
+    ]
   }
 ]

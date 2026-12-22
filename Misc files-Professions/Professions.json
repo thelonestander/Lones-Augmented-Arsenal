@@ -272,5 +272,48 @@
       "male": [ "briefs", "collarpin", "diamond_ring" ],
       "female": [ "panties", "hairpin", "pearl_collar" ]
     }
+  },
+  {
+    "type": "profession",
+    "id": "bionic_survivor_lone",
+    "name": { "str": "Bionic Lone Survivor" },
+    "description": "You have your cyber pup, and your deployable vehicles. The world is your oyster, and the water is too.",
+    "points": 8,
+	"CBMs": [ "bio_lightning_emitter", "bio_faraday", "bio_chain_lightning", "bio_power_storage_mkII" ],
+
+    "skills": [
+      { "name": "survival", "level": 3 },
+      { "name": "fabrication", "level": 3 },
+      { "name": "electronics", "level": 2 },
+      { "name": "melee", "level": 2 },
+	  { "name": "driving", "level": 3 }
+    ],
+
+    "pets": [
+      { "name": "mon_cyber_german", "amount": 1 }
+    ],
+
+    "items": {
+      "both": {
+        "items": [
+          "cbma_bionic_armor",
+          "cbma_bionic_gloves",
+          "cbma_bionic_boots",
+          "cbma_bionic_duster",
+          "cbma_inner_suite",
+          "rope_6",
+		  "kevlar_pa_small_quadruped",
+		  "adv_UPS_off",
+		  "adv_UPS_off",
+		  "folded_mini_boat",
+		  "folded_mini_bike"
+        ],
+        "entries": [
+          { "item": "plasma_longbow", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "cbma_mono_knife", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "plut_cell", "charges": 100 }
+        ]
+      }
+    }
   }
 ]

@@ -73,14 +73,19 @@
     "turns_per_charge": 18,
     "revert_to": "atomic_watch_mark_l",
     "relic_data": {
-      "passive_effects": [
+  "passive_effects": [
+    {
+      "has": "WORN",
+      "condition": "ALWAYS",
+      "values": [
         {
-          "has": "WORN",
-          "condition": "ACTIVE",
-          "values": [ { "value": "STRENGTH", "add": 2 } ]
+          "value": "STRENGTH",
+          "add": 2
         }
       ]
-    },
+    }
+  ]
+},
     "use_action": {
       "type": "transform",
       "menu_text": "Turn off",
