@@ -353,5 +353,45 @@
 	"storage": "10 L",
     "material_thickness": 1,
     "flags": [ "VARSIZE", "SKINTIGHT", "POWERARMOR_COMPATIBLE", "ALLOWS_WINGS" ]
+  },
+  {
+    "id": "old_dog_tags",
+    "type": "ARMOR",
+    "name": {
+      "str": "anomalous dog tags",
+      "str_pl": "sets of anomalous dog tags"
+    },
+    "description": "A pair of battered military identification tags hanging from a stainless steel ball chain. Their surfaces are covered in strange, almost imperceptible distortions. Occasionally, incoming projectiles seem to veer away from their wearer. Unfortunately, the same anomaly appears to make other injuries more severe.",
+    "weight": "30 g",
+    "volume": "50 ml",
+    "price": "100 USD",
+    "price_postapoc": "250 USD",
+    "material": [ "steel" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "category": "clothing",
+    "covers": [ "torso" ],
+    "coverage": 0,
+    "encumbrance": 0,
+    "warmth": 0,
+    "material_thickness": 0,
+    "flags": [ "SKINTIGHT", "SECRET_ENCHANTMENTS" ],
+    "relic_data": {
+      "passive_effects": [
+        {
+          "conditions": [ "WORN" ],
+          "values": [
+            {
+              "value": "FORCEFIELD_BULLET",
+              "add": 15
+            },
+            {
+              "value": "ARMOR",
+              "add": 1
+            }
+          ]
+        }
+      ]
+    }
   }
 ]
