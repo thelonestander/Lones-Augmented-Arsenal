@@ -435,5 +435,80 @@
       "WORN_GUN",
 	  "NO_UNLOAD"
     ]
+  },
+  {
+    "id": "laa77_wraith_plasma_caster",
+    "type": "GUN",
+    "copy-from": "mollee_gunpack",
+    "name": {
+      "str": "LAA-77 Wraith shoulder plasma caster"
+    },
+    "description": "An experimental shoulder-mounted plasma cannon developed for augmented soldiers. The Wraith features an articulated targeting assembly, compact plasma accelerator, and permanently integrated atomic power cell. Its internal plutonium generator slowly replenishes the weapon's energy reserves, allowing it to fire devastating bolts of superheated plasma while leaving both hands free.",
+    "symbol": "(",
+    "color": "light_blue",
+    "weight": "4500 g",
+    "volume": "5 L",
+    "price": "250000 USD",
+    "price_postapoc": "15000 USD",
+    "material": [
+      "steel",
+      "plastic"
+    ],
+    "skill": "rifle",
+    "weapon_category": [
+      "RIFLES"
+    ],
+    "ammo": "battery",
+    "clip_size": 30,
+    "reload": 150,
+    "ranged_damage": {
+      "damage_type": "heat",
+      "amount": 65
+    },
+    "ammo_effects": [
+      "PLASMA",
+      "FLAME",
+      "EXPLOSIVE_SMALL"
+    ],
+    "range": 18,
+    "dispersion": 180,
+    "sight_dispersion": 60,
+    "durability": 8,
+    "handling": 5,
+    "to_hit": -2,
+    "bashing": 5,
+    "valid_mod_locations": [],
+    "modes": [
+      [
+        "DEFAULT",
+        "semi",
+        1
+      ]
+    ],
+    "armor_data": {
+      "covers": [
+        "torso"
+      ],
+      "coverage": 10,
+      "encumbrance": 15,
+      "material_thickness": 2
+    },
+    "relic_data": {
+      "recharge_scheme": [
+        {
+          "type": "time",
+          "interval": "3 m",
+          "rate": 1
+        }
+      ]
+    },
+    "flags": [
+      "OVERSIZE",
+      "WORN_GUN",
+      "NEVER_JAMS",
+      "PYROMANIAC_WEAPON",
+      "NO_UNLOAD"
+    ]
   }
 ]
+
