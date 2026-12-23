@@ -1,0 +1,57 @@
+[
+  {
+    "type": "item_group",
+    "id": "laa_military_combat_manuals",
+    "subtype": "distribution",
+    "//": "Rare military close-quarters combat training manuals.",
+    "entries": [
+      {
+        "item": "manual_laa_titan_grappling",
+        "prob": 55
+      },
+      {
+        "item": "manual_laa_ballistic_cqc",
+        "prob": 45
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_military_training_documents",
+    "subtype": "collection",
+    "//": "Military training document cache.",
+    "entries": [
+      {
+        "group": "laa_military_combat_manuals",
+        "prob": 8
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_military_advanced_training_documents",
+    "subtype": "collection",
+    "//": "Advanced military training document cache.",
+    "entries": [
+      {
+        "group": "laa_military_combat_manuals",
+        "prob": 15
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "military",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "manual_laa_titan_grappling",
+        "prob": 2
+      },
+      {
+        "item": "manual_laa_ballistic_cqc",
+        "prob": 2
+      }
+    ]
+  }
+]

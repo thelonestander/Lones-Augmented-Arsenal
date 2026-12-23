@@ -1,0 +1,38 @@
+[
+  {
+    "id": "manual_laa_titan_grappling",
+    "type": "BOOK",
+    "name": {
+      "str": "Titan Grappling: Advanced Combat Manual"
+    },
+    "description": "A comprehensive military close-quarters combat manual detailing advanced throws, joint manipulation, momentum redirection, and weapon-assisted grappling. The techniques emphasize using overwhelming physical strength to control and launch opponents.",
+    "weight": "850 g",
+    "volume": "750 ml",
+    "price": "120 USD",
+    "symbol": "?",
+    "color": "dark_gray",
+    "material": [ "paper" ],
+    "martial_art": "style_laa_titan_grappling",
+    "time": 45,
+    "fun": 0,
+    "intelligence": 8
+  },
+  {
+    "id": "manual_laa_ballistic_cqc",
+    "type": "BOOK",
+    "name": {
+      "str": "Ballistic CQC: Gun-Fu Combat Manual"
+    },
+    "description": "An advanced tactical training manual describing close-quarters firearm manipulation, weapon strikes, evasive maneuvers, and rapid transitions between shooting and hand-to-hand combat. Originally developed for specialized security and military personnel.",
+    "weight": "750 g",
+    "volume": "750 ml",
+    "price": "150 USD",
+    "symbol": "?",
+    "color": "light_blue",
+    "material": [ "paper" ],
+    "martial_art": "style_laa_ballistic_cqc",
+    "time": 45,
+    "fun": 1,
+    "intelligence": 9
+  }
+]

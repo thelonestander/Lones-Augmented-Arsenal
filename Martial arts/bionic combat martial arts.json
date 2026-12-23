@@ -1,0 +1,175 @@
+[
+  {
+    "type": "martial_art",
+    "id": "style_laa_titan_grappling",
+    "name": "Titan Grappling",
+	"learn_difficulty": 8,
+    "description": "A close-quarters combat discipline emphasizing powerful throws, joint control, takedowns, and battlefield positioning. Practitioners can throw opponents while armed or unarmed.",
+    "initiate": [
+      "You prepare to overpower your opponents.",
+      "%s prepares to overpower their opponents."
+    ],
+    "techniques": [
+  "tec_laa_titan_throw",
+  "tec_laa_titan_sweep",
+  "tec_laa_titan_counter",
+  "tec_laa_titan_launch",
+  "tec_laa_brutal_counter",
+  "tec_laa_titan_followthrough"
+  ],
+    "weapons": [
+      "cbma_mono_knife",
+      "cbma_mono_sword",
+      "cbma_mono_spear",
+      "cbma_mono_cutter",
+      "chainwhip"
+    ]
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_titan_throw",
+    "name": "Titan Throw",
+    "messages": [
+      "You hurl %s backward!",
+      "<npcname> hurls %s backward!"
+    ],
+    "unarmed_allowed": true,
+    "melee_allowed": true,
+    "crit_ok": true,
+    "knockback_dist": 2,
+    "down_dur": 2,
+    "weighting": 2
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_titan_sweep",
+    "name": "Titan Sweep",
+    "messages": [
+      "You sweep %s off their feet!",
+      "<npcname> sweeps %s off their feet!"
+    ],
+    "unarmed_allowed": true,
+    "melee_allowed": true,
+    "crit_ok": true,
+    "down_dur": 2,
+    "weighting": 2
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_titan_counter",
+    "name": "Counter Throw",
+    "messages": [
+      "You redirect %s and throw them aside!",
+      "<npcname> redirects %s and throws them aside!"
+    ],
+    "unarmed_allowed": true,
+    "melee_allowed": true,
+    "defensive": true,
+    "dodge_counter": true,
+    "knockback_dist": 1,
+    "down_dur": 1
+  },
+  {
+    "type": "martial_art",
+    "id": "style_laa_ballistic_cqc",
+    "name": "Ballistic CQC",
+	"learn_difficulty": 9,
+    "description": "A cinematic gun-fighting discipline combining firearm strikes, evasive movement, and close-quarters takedowns.",
+    "initiate": [
+      "You assume a fluid close-quarters shooting stance.",
+      "%s assumes a fluid close-quarters shooting stance."
+    ],
+    "techniques": [
+      "tec_laa_pistol_whip",
+      "tec_laa_ballistic_shove",
+      "tec_laa_ballistic_counter"
+    ],
+    "weapons": [
+      "double_m4a1",
+      "rm11b_sniper_rifle_on"
+    ]
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_pistol_whip",
+    "name": "Weapon Strike",
+    "messages": [
+      "You strike %s with your weapon!",
+      "<npcname> strikes %s with their weapon!"
+    ],
+    "melee_allowed": true,
+    "crit_ok": true,
+    "stun_dur": 1,
+    "weighting": 2
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_ballistic_shove",
+    "name": "Tactical Shove",
+    "messages": [
+      "You drive %s backward to create distance!",
+      "<npcname> drives %s backward!"
+    ],
+    "melee_allowed": true,
+    "crit_ok": true,
+    "knockback_dist": 1,
+    "weighting": 2
+  },
+  {
+    "type": "technique",
+    "id": "tec_laa_ballistic_counter",
+    "name": "Close-Quarters Counter",
+    "messages": [
+      "You evade %s and strike back!",
+      "<npcname> evades %s and strikes back!"
+    ],
+    "melee_allowed": true,
+    "defensive": true,
+    "dodge_counter": true
+  },
+  {
+  "type": "technique",
+  "id": "tec_laa_titan_launch",
+  "name": "Titan Launch",
+  "messages": [
+    "You seize %s and launch them through the air!",
+    "<npcname> seizes %s and launches them through the air!"
+  ],
+  "unarmed_allowed": true,
+  "melee_allowed": true,
+  "crit_ok": true,
+  "knockback_dist": 4,
+  "down_dur": 3,
+  "weighting": 1
+},
+{
+  "type": "technique",
+  "id": "tec_laa_brutal_counter",
+  "name": "Brutal Counter",
+  "messages": [
+    "You redirect %s's momentum and violently throw them backward!",
+    "<npcname> redirects %s's momentum and violently throws them backward!"
+  ],
+  "unarmed_allowed": true,
+  "melee_allowed": true,
+  "defensive": true,
+  "dodge_counter": true,
+  "knockback_dist": 3,
+  "down_dur": 2,
+  "weighting": 2
+},
+{
+  "type": "technique",
+  "id": "tec_laa_titan_followthrough",
+  "name": "Titan Follow-Through",
+  "messages": [
+    "You deliver a devastating follow-through strike against %s!",
+    "<npcname> delivers a devastating follow-through strike against %s!"
+  ],
+  "unarmed_allowed": true,
+  "melee_allowed": true,
+  "crit_ok": true,
+  "down_dur": 2,
+  "weighting": 2
+}
+]

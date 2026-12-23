@@ -23,6 +23,6 @@
     "revert_to_itype": "bot_recon",
     "death_drops": { "groups": [ [ "robots", 4 ], [ "manhack", 1 ], [ "turret_searchlight", 1 ] ] },
     "death_function": [ "BROKEN" ],
-    "extend": { "flags": [ "HIT_AND_RUN" ] }
+    "extend": { "flags": [ "HIT_AND_RUN", "SEES", "FLIES", "NOHEAD", "ELECTRONIC", "NO_BREATHE", "BIOPROOF", "CAN_BE_ORDERED" ] }
   }
   ]
