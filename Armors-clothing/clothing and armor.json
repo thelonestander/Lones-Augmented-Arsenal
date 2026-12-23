@@ -384,10 +384,6 @@
             {
               "value": "FORCEFIELD_BULLET",
               "add": 15
-            },
-            {
-              "value": "ARMOR",
-              "add": 1
             }
           ]
         }
