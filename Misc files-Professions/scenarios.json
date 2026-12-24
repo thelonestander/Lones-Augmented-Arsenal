@@ -5,9 +5,9 @@
     "name": "One of the last alive",
     "points": 8,
 	"forced_traits": [ "HAS_NEMESIS" ],
-    "description": "With all the tech you had, your not suprised you lasted this long, but you wonder if anyone else made it out. Guess we will see.",
+    "description": "With all the tech you had, you weren't surprised you lasted this long, but you wonder if anyone else made it out. Guess we'll see.",
     "start_name": "Smart survivor",
-    "allowed_locs": [ "sloc_military_base_barracks", "sloc_military_base_mess_hall", "sloc_military_base_communications_center", "sloc_mansion",  ],
+    "allowed_locs": [ "sloc_military_base_barracks", "sloc_military_base_mess_hall", "sloc_military_base_communications_center", "sloc_mansion" ],
     "professions": [
       "cbma_test_prof",
       "bionic_long_range_recon",

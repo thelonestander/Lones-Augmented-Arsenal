@@ -23,6 +23,6 @@
     "magazines": [ [ "45", [ "af2011_mag", "af2011_bigmag" ] ] ],
 	"modes": [
     [ "DEFAULT", "double", 2 ]
-  ],
+  ]
   }
   ]

@@ -1137,7 +1137,7 @@
     "name": {
       "str": "inner armored suit (off)"
     },
-    "description": "A thin, strong Myamar inner suit covering the entire body. The artificial muscles are not powered and do not perform as expected. Power supply is started by starting up.",
+    "description": "A thin, strong myomer inner suit covering the entire body. The artificial muscles are not powered and do not perform as expected. Power supply is started by starting up.",
     "weight": "100 g",
     "volume": "3500 ml",
     "price": "400 USD",
@@ -1216,7 +1216,7 @@
     "name": {
       "str": "inner armored suit (on)"
     },
-    "description": "A thin, strong Myamar inner suit covering the entire body. Electric power is supplied to the artificial muscles, and the original performance is exhibited.",
+    "description": "A thin, strong myomer inner suit covering the entire body. Electric power is supplied to the artificial muscles, and the original performance is exhibited.",
     "weight": "100 g",
     "volume": "3500 ml",
     "price": "400 USD",
@@ -2041,7 +2041,7 @@
     "name": {
       "str": "inner armored suit (off) (UPS)"
     },
-    "description": "A thin and strong inner cover made of Myamar fiber that covers the entire body so that it can be fed by UPS. The artificial muscles are not powered and do not perform as expected. Power supply is started by starting up.",
+    "description": "A thin and strong inner cover made of myomer fiber that covers the entire body so that it can be fed by UPS. The artificial muscles are not powered and do not perform as expected. Power supply is started by starting up.",
     "weight": "100 g",
     "volume": "3500 ml",
     "price": "400 USD",
@@ -2126,7 +2126,7 @@
     "name": {
       "str": "inner armored suit (on) (UPS)"
     },
-    "description": "A thin and strong inner cover made of Myamar fiber that covers the entire body so that it can be fed by UPS. Electric power is supplied to the artificial muscles, and the original performance is exhibited.",
+    "description": "A thin and strong inner cover made of myomer fiber that covers the entire body so that it can be fed by UPS. Electric power is supplied to the artificial muscles, and the original performance is exhibited.",
     "weight": "100 g",
     "volume": "3500 ml",
     "price": "400 USD",
@@ -2236,7 +2236,7 @@
       "str": "bionic power armor",
       "str_pl": "suits of bionic power armor"
     },
-    "description": "Built to be used by bionic soldiers this armor is extremly protective. It connects to the user via a bionic interface that uses the users bionic power reserves.",
+    "description": "Built to be used by bionic soldiers, this armor is extremely protective. It connects to the user via a bionic interface that uses the user's bionic power reserves.",
     "weight": "50 kg",
     "volume": "80 L",
     "item_vars": {
@@ -2306,7 +2306,7 @@
       "str": "bionic power armor (active)",
       "str_pl": "suits of bionic power armor (active)"
     },
-    "description": "Built to be used by bionic soldiers this armor is extremly protective. It connects to the user via a bionic interface that uses the users bionic power reserves.",
+    "description": "Built to be used by bionic soldiers, this armor is extremely protective. It connects to the user via a bionic interface that uses the user's bionic power reserves.",
     "extend": {
       "flags": [
         "HEAVY_WEAPON_SUPPORT",

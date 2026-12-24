@@ -3,8 +3,8 @@
     "id": "plasma_emitter_rifle",
     "copy-from": "rifle_energy",
     "type": "GUN",
-    "name": { "str": "Cbm-P Lasma Rifle" },
-    "description": "A state-of-the-art plasma rifle, made from state of the art materials. Shoots super heated plasma that creates a small explosion on hit. You dont even know how this is made.",
+    "name": { "str": "Cbm-P Plasma Rifle" },
+    "description": "A state-of-the-art plasma rifle, made from state-of-the-art materials. Shoots superheated plasma that creates a small explosion on hit. You don't even know how this is made.",
     "weight": "2950 g",
     "volume": "3 L",
     "price": "10000 USD",
@@ -273,7 +273,7 @@
     "type": "transform",
     "target": "cbmp_plasma_sword_off",
     "msg": "The plasma blade collapses into a swirl of dissipating ionized gas."
-  },
+  }
 },
 {
   "id": "plasma_emitter_double_assault",

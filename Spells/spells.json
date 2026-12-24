@@ -43,7 +43,7 @@
     "min_field_intensity": 1,
     "max_field_intensity": 4,
     "field_chance": 2,
-    "field_intensity_increment": 0.07,
+    "field_intensity_increment": 0.07
   },
   {
     "id": "spell_powerfist_acid",
@@ -64,6 +64,6 @@
     "min_field_intensity": 1,
     "max_field_intensity": 4,
     "field_chance": 2,
-    "field_intensity_increment": 0.07,
+    "field_intensity_increment": 0.07
   }
 ]
