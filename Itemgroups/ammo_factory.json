@@ -1,0 +1,65 @@
+[
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_guns",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "ar15", "prob": 18 },
+      { "item": "m4a1", "prob": 15 },
+      { "item": "m9", "prob": 20 },
+      { "item": "glock_17", "prob": 15 },
+      { "item": "folding_rifle_on", "prob": 12 },
+      { "item": "beretta_93r", "prob": 10 },
+      { "item": "deagle_50ae", "prob": 8 },
+      { "item": "beowolf_ar", "prob": 2 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_ammunition",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "223", "prob": 25, "charges": [ 10, 60 ] },
+      { "item": "556", "prob": 20, "charges": [ 10, 60 ] },
+      { "item": "9mm", "prob": 20, "charges": [ 10, 60 ] },
+      { "item": "shot_00", "prob": 12, "charges": [ 5, 25 ] },
+      { "item": "308", "prob": 10, "charges": [ 5, 30 ] },
+      { "item": "50_beowulf", "prob": 4, "charges": [ 5, 20 ] },
+      { "item": "50ae", "prob": 9, "charges": [ 5, 20 ] }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_reloading",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "press", "prob": 15 },
+      { "item": "puller", "prob": 20 },
+      { "item": "press_dowel", "prob": 10 },
+      { "item": "press_workbench_item", "prob": 5 },
+      { "group": "ammo_parts", "prob": 50 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_gun_books",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "recipe_bullets", "prob": 35 },
+      { "item": "mag_rifle", "prob": 25 },
+      { "item": "manual_pistol", "prob": 20 },
+      { "item": "manual_shotgun", "prob": 20 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_materials",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "scrap", "prob": 25, "count": [ 1, 5 ] },
+      { "item": "steel_chunk", "prob": 20, "count": [ 1, 3 ] },
+      { "item": "chem_black_powder", "prob": 20, "charges": [ 20, 200 ] },
+      { "group": "ammo_parts", "prob": 35 }
+    ]
+  }
+]
