@@ -69,7 +69,7 @@ This list is intended for documentation, debugging, and future development refer
 
 - XL_tactical_backpack - for the packrat (also a holster) 
 
-- cargo_duffel_bag - for the packrat that doesnt break your back (also a holster) 
+- cargo_duffel_bag - for the packrat that doesn't break your back (also a holster)
 
 - cargo_boots - has small storage
 
@@ -139,7 +139,7 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - dual_knife_trench - two knives in one! 
 
-- chain_sword - a sword you activate and its now a chainsword! 
+- chain_sword - a sword you activate and it's now a chainsword!
 
 - flamekatana_off - a katana with a hot head
 
@@ -163,11 +163,11 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - cbma_bionic_expert_trainer - comes with one of each cyber animal! 
 
-- bionic_long_range_recon - comes with a foldable gyrycopter and foldable solar cart!
+- bionic_long_range_recon - comes with a foldable gyrocopter and foldable solar cart!
 
 - bionic_survivor_nomad - comes with a bus
 
-- aug_planar_frontiersman - with a key to another dimesnion?! 
+- aug_planar_frontiersman - with a key to another dimension?!
 
 🐾 Monsters, Animals & Mechs
 - combat_bionic_mech - a new mech built with bionics in mind and much more combat friendly. 
@@ -217,9 +217,9 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - double_m249 - double barrel m249! what!
 
-- rm277 - bullpup intergrated silenced .277 cal rifle
+- rm277 - bullpup-integrated silenced .277 cal rifle
 
-- m134m - a mini minigun! So you dont need a window to fire! 
+- m134m - a mini minigun! So you don't need a window to fire!
 
 - double_mgl - double barrel grenade launcher!
 
@@ -257,7 +257,7 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - plasma_emitter_thrower - flamethrower but plasma 
 
-- cbmp_plasma_sword_off - a wondeful and cool plasma sword 
+- cbmp_plasma_sword_off - a wonderful and cool plasma sword
 
 - plasma_emitter_double_assault - double barrel = even more fun
 
@@ -273,11 +273,11 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - aa_12 - duh 
 
-- kf2_doomstick - a quad barrel shotgun, for when you want to destory your wrists
+- kf2_doomstick - a quad barrel shotgun, for when you want to destroy your wrists
 
 - m95_tact_shotgun - a belt fed shotgun 
 
-- cindy_suppressed_12g - an intergral suppressed shotgun!
+- cindy_suppressed_12g - an integral suppressed shotgun!
 
 🔧 Random Items / Tools / Tech
 
@@ -289,7 +289,7 @@ holdout_holster - can allow a mag and a gun at the same time
 
 - cbma_myomer_fiber
 
-- powered_flight_wings - for when you dont want to mutate but also not use a cbm
+- powered_flight_wings - for when you don't want to mutate but also not use a cbm
 
 - imalentms18 - for when you need to light the world
 

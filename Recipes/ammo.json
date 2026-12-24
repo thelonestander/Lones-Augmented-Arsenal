@@ -13,6 +13,6 @@
     "charges": 1,
     "reversible": true,
     "using": [ [ "rifle_bullet_forming", 4 ], [ "ammo_bullet", 3 ] ],
-    "components": [ [ [ "50ae_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "chem_black_powder", 9 ] ], [ [ "copper", 2 ] ] ],
+    "components": [ [ [ "50ae_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "chem_black_powder", 9 ] ], [ [ "copper", 2 ] ] ]
   }
 ]

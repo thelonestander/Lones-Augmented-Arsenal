@@ -239,7 +239,7 @@
     "type": "profession",
     "id": "aug_planar_frontiersman",
     "name": { "male": "Succeeded Planar Frontiersman", "female": "Succeeded Planar Frontierswoman" },
-    "description": "When the Cataclysm came, you were getting into your gear, prepared for the first manned entrance through a stabilized portal in the lab - just a quick five-minute scouting trip.  You were the last one left in the room when the portal snapped shut and all hell broke loose. You actually reached through the portal and grabed a strange key. What is it?",
+    "description": "When the Cataclysm came, you were getting into your gear, prepared for the first manned entrance through a stabilized portal in the lab - just a quick five-minute scouting trip.  You were the last one left in the room when the portal snapped shut and all hell broke loose. You actually reached through the portal and grabbed a strange key. What is it?",
     "points": 4,
     "items": {
       "both": {
@@ -260,14 +260,14 @@
     "type": "profession",
     "id": "stark_executive",
     "name": "Stark Industries Executive",
-    "description": "You were the one chief executive of the Megacorporation Stark Industries. Marked consistently among the most powerful and influential persons of the world. Lets see if that tech was worth it.",
+    "description": "You were the chief executive of the Megacorporation Stark Industries, consistently marked among the most powerful and influential people in the world. Let's see if that tech was worth it.",
     "points": 8,
     "CBMs": [ "bio_batteries", "bio_power_storage_mkII", "bio_eye_enhancer", "bio_int_enhancer", "bio_memory", "bio_cable" ],
     "skills": [ { "level": 5, "name": "speech" }, { "level": 5, "name": "computer" } ],
     "starting_cash": 400000000,
     "items": {
       "both": {
-        "items": [ "tux", "dress_shoes", "socks", "atomic_watch_mark_l", "undershirt", "nano_spear", "armored_nanotech_cloak", "armored_nanotech_backpack", "hand_laser_glove" ],
+        "items": [ "tux", "dress_shoes", "socks", "atomic_watch_mark_l", "undershirt", "nano_spear", "armored_nanotech_cloak", "armored_nanotech_backpack", "hand_laser_glove" ]
       },
       "male": [ "briefs", "collarpin", "diamond_ring" ],
       "female": [ "panties", "hairpin", "pearl_collar" ]
