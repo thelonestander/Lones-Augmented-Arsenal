@@ -1,0 +1,24 @@
+[
+  {
+    "type": "mutation",
+    "id": "LAA_TITAN_GRAPPLING_TRAINING",
+    "name": { "str": "Titan Grappling Training" },
+    "points": 0,
+    "description": "Your military and pit-fighting experience taught you Titan Grappling.",
+    "initial_ma_styles": [ "style_laa_titan_grappling" ],
+    "valid": false,
+    "purifiable": false,
+    "profession": true
+  },
+  {
+    "type": "mutation",
+    "id": "LAA_BALLISTIC_CQC_TRAINING",
+    "name": { "str": "Ballistic CQC Training" },
+    "points": 0,
+    "description": "Your military background taught you Ballistic CQC.",
+    "initial_ma_styles": [ "style_laa_ballistic_cqc" ],
+    "valid": false,
+    "purifiable": false,
+    "profession": true
+  }
+]

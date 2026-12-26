@@ -26,6 +26,17 @@
       "bio_blade",
       "bio_weight"
     ]
+  },
+  {
+    "type": "scenario",
+    "id": "laa_underground_prizefighter",
+    "name": "Back in the Ring",
+    "description": "After your military service, you returned home and took illegal fights to make ends meet. You were in the underground arena when the Cataclysm began. The crowd has turned into a panic, and the way out runs through the pit.",
+    "points": 0,
+    "start_name": "Underground Arena",
+    "allowed_locs": [ "house_fight_s" ],
+    "professions": [ "laa_underground_prizefighter" ],
+    "flags": [ "LONE_START", "CHALLENGE" ]
   }
-  ]
+]
   

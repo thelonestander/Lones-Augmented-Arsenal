@@ -1,7 +1,10 @@
 [
   {
     "id": "manual_laa_titan_grappling",
-    "type": "BOOK",
+    "copy-from": "book_martial",
+    "type": "GENERIC",
+    "category": "books",
+    "use_action": "MA_MANUAL",
     "name": {
       "str": "Titan Grappling: Advanced Combat Manual"
     },
@@ -12,14 +15,19 @@
     "symbol": "?",
     "color": "dark_gray",
     "material": [ "paper" ],
-    "martial_art": "style_laa_titan_grappling",
-    "time": 45,
-    "fun": 0,
-    "intelligence": 8
+    "book_data": {
+      "martial_art": "style_laa_titan_grappling",
+      "time": 45,
+      "fun": 0,
+      "intelligence": 8
+    }
   },
   {
     "id": "manual_laa_ballistic_cqc",
-    "type": "BOOK",
+    "copy-from": "book_martial",
+    "type": "GENERIC",
+    "category": "books",
+    "use_action": "MA_MANUAL",
     "name": {
       "str": "Ballistic CQC: Gun-Fu Combat Manual"
     },
@@ -30,9 +38,11 @@
     "symbol": "?",
     "color": "light_blue",
     "material": [ "paper" ],
-    "martial_art": "style_laa_ballistic_cqc",
-    "time": 45,
-    "fun": 1,
-    "intelligence": 9
+    "book_data": {
+      "martial_art": "style_laa_ballistic_cqc",
+      "time": 45,
+      "fun": 1,
+      "intelligence": 9
+    }
   }
 ]
