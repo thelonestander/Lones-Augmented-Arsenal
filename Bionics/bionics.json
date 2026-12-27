@@ -46,7 +46,7 @@
     "occupied_bodyparts": [ [ "torso", 10 ] ],
     "fuel_options": [ "plut_cell", "c_atomic_battery_power" ],
 	"fuel_capacity": 10000,
-    "fuel_efficiency": 3,
+    "fuel_efficiency": 1,
 	"passive_fuel_efficiency": 1,
     "fuel_multiplier": 1500,
     "time": 1,
