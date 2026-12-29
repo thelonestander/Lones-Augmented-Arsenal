@@ -1,0 +1,10 @@
+ [
+ {
+    "id": "drugs_vending",
+    "type": "item_group",
+    "//": "Drugs that weren't bought during the panic",
+    "items": [
+      { "item": "advanced_trauma_bag", "prob": 10 }
+    ]
+  }
+  ]

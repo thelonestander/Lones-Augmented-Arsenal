@@ -593,6 +593,191 @@
       "group": "laa_blackmarket_gobag_contents",
       "items_fit": true
     }
+  },
+  {
+    "id": "advanced_trauma_bag",
+    "type": "ARMOR",
+    "name": {
+      "str": "advanced trauma bag"
+    },
+    "description": "A reinforced emergency medical backpack designed for combat medics, paramedics, and advanced trauma response teams. Its organized compartments accommodate a comprehensive assortment of medical kits, emergency medications, wound treatments, and a Rivtech RX12 jet injector.",
+    "weight": "2500 g",
+    "volume": "4 L",
+    "price": "6000 USD",
+    "material": [
+      "nylon",
+      "plastic"
+    ],
+    "symbol": "[",
+    "color": "red",
+    "covers": [
+      "TORSO"
+    ],
+    "coverage": 10,
+    "encumbrance": 15,
+    "storage": "45 L",
+    "warmth": 0,
+    "environmental_protection": 0,
+    "flags": [
+      "VARSIZE",
+      "WATER_FRIENDLY"
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "advanced_trauma_bag_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "1st_aid",
+        "count": 1
+      },
+      {
+        "item": "1st_aid_deluxe",
+        "count": 1
+      },
+      {
+        "item": "1st_aid_ifak",
+        "count": 1
+      },
+      {
+        "item": "bandages",
+        "count": 12
+      },
+      {
+        "item": "hemostatic_powder",
+        "count": 6
+      },
+      {
+        "item": "antiseptic",
+        "count": 2
+      },
+      {
+        "item": "disinfectant",
+        "count": 2
+      },
+      {
+        "item": "morphine",
+        "count": 6
+      },
+      {
+        "item": "oxycodone",
+        "count": 8
+      },
+      {
+        "item": "tramadol",
+        "count": 8
+      },
+      {
+        "item": "antibiotics",
+        "count": 2
+      },
+      {
+        "item": "aspirin",
+        "count": 12
+      },
+      {
+        "item": "antihistamine",
+        "count": 8
+      },
+      {
+        "item": "rx12_injector",
+        "count": 1
+      },
+      {
+        "item": "ampoule",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "advanced_trauma_bag_stocked",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "advanced_trauma_bag",
+        "prob": 100,
+        "contents-item": [
+          "1st_aid",
+          "1st_aid_deluxe",
+          "1st_aid_ifak",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "bandages",
+          "hemostatic_powder",
+          "hemostatic_powder",
+          "hemostatic_powder",
+          "hemostatic_powder",
+          "hemostatic_powder",
+          "hemostatic_powder",
+          "antiseptic",
+          "antiseptic",
+          "disinfectant",
+          "disinfectant",
+          "morphine",
+          "morphine",
+          "morphine",
+          "morphine",
+          "morphine",
+          "morphine",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "oxycodone",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "tramadol",
+          "antibiotics",
+          "antibiotics",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "aspirin",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "antihistamine",
+          "rx12_injector",
+          "ampoule",
+          "ampoule",
+          "ampoule",
+          "ampoule",
+          "ampoule",
+          "ampoule"
+        ]
+      }
+    ]
   }
 ]
 
