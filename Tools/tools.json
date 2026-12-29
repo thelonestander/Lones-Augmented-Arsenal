@@ -645,11 +645,7 @@
         "count": 12
       },
       {
-        "item": "hemostatic_powder",
-        "count": 6
-      },
-      {
-        "item": "antiseptic",
+        "item": "bfipowder",
         "count": 2
       },
       {
@@ -675,10 +671,6 @@
       {
         "item": "aspirin",
         "count": 12
-      },
-      {
-        "item": "antihistamine",
-        "count": 8
       },
       {
         "item": "rx12_injector",
