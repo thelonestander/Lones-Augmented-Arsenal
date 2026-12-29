@@ -4,19 +4,45 @@
     "id": "laa_bionic_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "cbma_bionic_armor" },
-      { "item": "cbma_bionic_helmet" },
-      { "item": "cbma_bionic_mask" },
-      { "item": "cbma_bionic_gloves" },
-      { "item": "cbma_bionic_boots" },
-      { "item": "cbma_bionic_duster" },
-      { "item": "cbma_inner_suite" },
-      { "item": "cbma_carry_frame" },
-      { "item": "cbma_mono_sword" },
-      { "item": "cbma_mono_knife" },
-      { "item": "bionic_medkit_box" },
-      { "item": "military_cbm_kit_box" },
-      { "item": "mre_box_medium" }
+      {
+        "item": "cbma_bionic_armor"
+      },
+      {
+        "item": "cbma_bionic_helmet"
+      },
+      {
+        "item": "cbma_bionic_mask"
+      },
+      {
+        "item": "cbma_bionic_gloves"
+      },
+      {
+        "item": "cbma_bionic_boots"
+      },
+      {
+        "item": "cbma_bionic_duster"
+      },
+      {
+        "item": "cbma_inner_suite"
+      },
+      {
+        "item": "cbma_carry_frame"
+      },
+      {
+        "item": "cbma_mono_sword"
+      },
+      {
+        "item": "cbma_mono_knife"
+      },
+      {
+        "item": "bionic_medkit_box"
+      },
+      {
+        "item": "military_cbm_kit_box"
+      },
+      {
+        "item": "mre_box_medium"
+      }
     ]
   },
   {
@@ -24,16 +50,36 @@
     "id": "laa_survival_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "XL_tactical_backpack" },
-      { "item": "cargo_boots" },
-      { "item": "cargo_socks" },
-      { "item": "folding_axe" },
-      { "item": "survival_spear" },
-      { "item": "imalentms18" },
-      { "item": "auto_lockpick" },
-      { "item": "mre_box_large" },
-      { "item": "mre_box_medium" },
-      { "item": "everyday_cbm_kit_box" }
+      {
+        "item": "XL_tactical_backpack"
+      },
+      {
+        "item": "cargo_boots"
+      },
+      {
+        "item": "cargo_socks"
+      },
+      {
+        "item": "folding_axe"
+      },
+      {
+        "item": "survival_spear"
+      },
+      {
+        "item": "imalentms18"
+      },
+      {
+        "item": "auto_lockpick"
+      },
+      {
+        "item": "mre_box_large"
+      },
+      {
+        "item": "mre_box_medium"
+      },
+      {
+        "item": "everyday_cbm_kit_box"
+      }
     ]
   },
   {
@@ -41,16 +87,36 @@
     "id": "laa_heavy_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "m134m" },
-      { "item": "double_m249" },
-      { "item": "double_mgl" },
-      { "item": "cbma_enhanced_armor" },
-      { "item": "cbma_enhanced_helmet" },
-      { "item": "cbma_enhanced_gloves" },
-      { "item": "cbma_enhanced_boots" },
-      { "item": "cbma_carry_frame" },
-      { "item": "bionic_medkit_box" },
-      { "item": "mre_box_large" }
+      {
+        "item": "m134m"
+      },
+      {
+        "item": "double_m249"
+      },
+      {
+        "item": "double_mgl"
+      },
+      {
+        "item": "cbma_enhanced_armor"
+      },
+      {
+        "item": "cbma_enhanced_helmet"
+      },
+      {
+        "item": "cbma_enhanced_gloves"
+      },
+      {
+        "item": "cbma_enhanced_boots"
+      },
+      {
+        "item": "cbma_carry_frame"
+      },
+      {
+        "item": "bionic_medkit_box"
+      },
+      {
+        "item": "mre_box_large"
+      }
     ]
   },
   {
@@ -58,16 +124,36 @@
     "id": "laa_recon_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "cindy_suppressed_12g" },
-      { "item": "rm277" },
-      { "item": "miltary_aim_assist_goggles" },
-      { "item": "temporal_shoes_off" },
-      { "item": "cargo_duffel_bag" },
-      { "item": "holdout_holster" },
-      { "item": "dual_action_otf_blade" },
-      { "item": "auto_lockpick" },
-      { "item": "imalentms18" },
-      { "item": "mre_box_medium" }
+      {
+        "item": "cindy_suppressed_12g"
+      },
+      {
+        "item": "rm277"
+      },
+      {
+        "item": "miltary_aim_assist_goggles"
+      },
+      {
+        "item": "temporal_shoes_off"
+      },
+      {
+        "item": "cargo_duffel_bag"
+      },
+      {
+        "item": "holdout_holster"
+      },
+      {
+        "item": "dual_action_otf_blade"
+      },
+      {
+        "item": "auto_lockpick"
+      },
+      {
+        "item": "imalentms18"
+      },
+      {
+        "item": "mre_box_medium"
+      }
     ]
   },
   {
@@ -75,16 +161,36 @@
     "id": "laa_engineer_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "cbma_myomer_repair_tool" },
-      { "item": "cbma_myomer_fiber" },
-      { "item": "pro_oxy_torch" },
-      { "item": "auto_safecracker" },
-      { "item": "auto_lockpick" },
-      { "item": "cyber_power_mod" },
-      { "item": "double_plutonium_core" },
-      { "item": "blob_tailors_kit" },
-      { "item": "folding_axe" },
-      { "item": "mre_box_medium" }
+      {
+        "item": "cbma_myomer_repair_tool"
+      },
+      {
+        "item": "cbma_myomer_fiber"
+      },
+      {
+        "item": "pro_oxy_torch"
+      },
+      {
+        "item": "auto_safecracker"
+      },
+      {
+        "item": "auto_lockpick"
+      },
+      {
+        "item": "cyber_power_mod"
+      },
+      {
+        "item": "double_plutonium_core"
+      },
+      {
+        "item": "blob_tailors_kit"
+      },
+      {
+        "item": "folding_axe"
+      },
+      {
+        "item": "mre_box_medium"
+      }
     ]
   },
   {
@@ -92,64 +198,98 @@
     "id": "laa_blackmarket_gobag_contents",
     "subtype": "collection",
     "entries": [
-      { "item": "blackmarket_cbm_kit_box" },
-      { "item": "plasma_emitter_suppressed" },
-      { "item": "cbmp_plasma_sword_off" },
-      { "item": "life_card" },
-      { "item": "apache_knuckleduster" },
-      { "item": "holdout_holster" },
-      { "item": "auto_safecracker" },
-      { "item": "auto_lockpick" },
-      { "item": "bionic_medkit_box" },
-      { "item": "mre_box_small" }
+      {
+        "item": "blackmarket_cbm_kit_box"
+      },
+      {
+        "item": "plasma_emitter_suppressed"
+      },
+      {
+        "item": "cbmp_plasma_sword_off"
+      },
+      {
+        "item": "life_card"
+      },
+      {
+        "item": "apache_knuckleduster"
+      },
+      {
+        "item": "holdout_holster"
+      },
+      {
+        "item": "auto_safecracker"
+      },
+      {
+        "item": "auto_lockpick"
+      },
+      {
+        "item": "bionic_medkit_box"
+      },
+      {
+        "item": "mre_box_small"
+      }
     ]
   },
   {
     "type": "item_group",
     "id": "lmoe_guns",
-    "extend": {
-      "items": [
-        [ "laa_survival_gobag", 2 ]
+    "items": [
+      [
+        "laa_survival_gobag",
+        2
       ]
-    }
+    ]
   },
   {
     "type": "item_group",
     "id": "military",
-    "extend": {
-      "items": [
-        [ "laa_recon_gobag", 2 ],
-        [ "laa_heavy_gobag", 1 ],
-        [ "laa_bionic_gobag", 1 ]
+    "items": [
+      [
+        "laa_recon_gobag",
+        2
+      ],
+      [
+        "laa_heavy_gobag",
+        1
+      ],
+      [
+        "laa_bionic_gobag",
+        1
       ]
-    }
+    ]
   },
   {
     "type": "item_group",
     "id": "mil_hw",
-    "extend": {
-      "items": [
-        [ "laa_heavy_gobag", 2 ]
+    "items": [
+      [
+        "laa_heavy_gobag",
+        2
       ]
-    }
+    ]
   },
   {
     "type": "item_group",
     "id": "vault",
-    "extend": {
-      "items": [
-        [ "laa_blackmarket_gobag", 1 ],
-        [ "laa_bionic_gobag", 1 ]
+    "items": [
+      [
+        "laa_blackmarket_gobag",
+        1
+      ],
+      [
+        "laa_bionic_gobag",
+        1
       ]
-    }
+    ]
   },
   {
     "type": "item_group",
     "id": "contraband",
-    "extend": {
-      "items": [
-        [ "laa_blackmarket_gobag", 1 ]
+    "items": [
+      [
+        "laa_blackmarket_gobag",
+        1
       ]
-    }
+    ]
   }
 ]
