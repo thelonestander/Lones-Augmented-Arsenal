@@ -509,6 +509,90 @@
       "PYROMANIAC_WEAPON",
       "NO_UNLOAD"
     ]
+  },
+  {
+    "id": "laa_bionic_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "bionic operator deployment bag" },
+    "description": "A reinforced deployment bag containing a complete set of bionic combat equipment. Issued to augmented operators preparing for extended combat operations. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_bionic_gobag_contents",
+      "items_fit": true
+    }
+  },
+  {
+    "id": "laa_survival_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "survival specialist deployment bag" },
+    "description": "A massive expedition bag containing survival equipment, provisions, and practical weapons. Designed for independent operations far from civilization. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_survival_gobag_contents",
+      "items_fit": true
+    }
+  },
+  {
+    "id": "laa_heavy_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "heavy weapons deployment bag" },
+    "description": "An enormous reinforced military duffel containing heavy weapons and combat support equipment. Intended for operators who consider overwhelming firepower a reasonable solution to most problems. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_heavy_gobag_contents",
+      "items_fit": true
+    }
+  },
+  {
+    "id": "laa_recon_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "recon specialist deployment bag" },
+    "description": "A compactly organized deployment kit containing reconnaissance equipment, suppressed weapons, and specialized mobility gear. Intended for scouting and infiltration operations. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_recon_gobag_contents",
+      "items_fit": true
+    }
+  },
+  {
+    "id": "laa_engineer_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "combat engineer deployment bag" },
+    "description": "A heavy technical deployment bag filled with advanced maintenance tools, repair equipment, and specialized engineering supplies. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_engineer_gobag_contents",
+      "items_fit": true
+    }
+  },
+  {
+    "id": "laa_blackmarket_gobag",
+    "copy-from": "gobag",
+    "type": "ARMOR",
+    "name": { "str": "black market operative deployment bag" },
+    "description": "An unmarked military deployment bag containing restricted experimental technology, concealed weapons, and illegally acquired cybernetic equipment. Activate to unpack.",
+    "looks_like": "gobag",
+    "repairs_like": "backpack_hiking",
+    "use_action": {
+      "type": "unpack",
+      "group": "laa_blackmarket_gobag_contents",
+      "items_fit": true
+    }
   }
 ]
 
