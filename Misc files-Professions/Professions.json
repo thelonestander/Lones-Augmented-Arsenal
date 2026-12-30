@@ -5,7 +5,7 @@
     "name": { "str": "Prototype Bionic Soldier" },
     "description": "You trained the newest cyberdogs as a last‑resort military asset. Now that the world has ended, you get to keep one. Equipped with prototype bionic armor, you're ready to fight.",
     "points": 8,
-	"CBMs": [ "bio_lightning_emitter", "bio_flashlight", "bio_chain_lightning", "bio_power_storage_mkII" ],
+	"CBMs": [ "bio_lightning_emitter", "bio_flashlight", "bio_chain_lightning", "bio_power_storage_mkII", "bio_faraday" ],
 
     "skills": [
       { "name": "survival", "level": 2 },
@@ -133,6 +133,7 @@
       "bio_fingerhack",
       "bio_lockpick",
       "bio_face_mask",
+	  "bio_faraday",
 	  "bio_cable",
       "bio_alarm",
 	  "bio_lightning_emitter",
@@ -279,7 +280,7 @@
     "name": { "str": "Bionic Lone Survivor" },
     "description": "You have your cyber pup, and your deployable vehicles. The world is your oyster, and the water is too.",
     "points": 8,
-	"CBMs": [ "bio_lightning_emitter", "bio_faraday", "bio_chain_lightning", "bio_power_storage_mkII" ],
+	"CBMs": [ "bio_lightning_emitter", "bio_faraday", "bio_chain_lightning", "bio_power_storage_mkII", "bio_faraday" ],
 
     "skills": [
       { "name": "survival", "level": 3 },
