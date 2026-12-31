@@ -61,5 +61,20 @@
       { "item": "chem_black_powder", "prob": 20, "charges": [ 20, 200 ] },
       { "group": "ammo_parts", "prob": 35 }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "laa_ammo_factory_crate_ammo",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "6mm", "prob": 35 },
+      { "item": "50_beowulf", "prob": 20 },
+      { "item": "50ae", "prob": 20 },
+      { "item": "9mmfmj", "prob": 7 },
+      { "item": "45_acp", "prob": 5 },
+      { "item": "40sw", "prob": 4 },
+      { "item": "223", "prob": 5 },
+      { "item": "308", "prob": 4 }
+    ]
   }
 ]
