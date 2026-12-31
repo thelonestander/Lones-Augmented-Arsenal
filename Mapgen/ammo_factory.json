@@ -143,13 +143,48 @@
         { "group": "laa_ammo_factory_gun_books", "x": [ 33, 33 ], "y": [ 32, 32 ], "chance": 100, "repeat": [ 1, 2 ] },
         { "group": "laa_ammo_factory_gun_books", "x": [ 36, 36 ], "y": [ 32, 32 ], "chance": 100, "repeat": [ 1, 2 ] },
         { "group": "laa_ammo_factory_materials", "x": [ 25, 25 ], "y": [ 40, 40 ], "chance": 100, "repeat": [ 3, 4 ] },
-        { "group": "laa_ammo_factory_materials", "x": [ 46, 46 ], "y": [ 40, 40 ], "chance": 100, "repeat": [ 3, 4 ] }
+        { "group": "laa_ammo_factory_materials", "x": [ 46, 46 ], "y": [ 40, 40 ], "chance": 100, "repeat": [ 3, 4 ] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 25, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 28, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 31, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 37, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 40, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 42, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 44, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 46, "y": 29, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 26, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 29, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 31, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 36, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 39, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 41, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 43, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 45, "y": 30, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 26, "y": 33, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 31, "y": 33, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 38, "y": 33, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 41, "y": 33, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 45, "y": 33, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 26, "y": 36, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 31, "y": 36, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 38, "y": 36, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 41, "y": 36, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 45, "y": 36, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 29, "y": 41, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 30, "y": 41, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 42, "y": 41, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 43, "y": 41, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 29, "y": 42, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 30, "y": 42, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 42, "y": 42, "chance": 80, "repeat": [4, 8] },
+		{ "group": "laa_ammo_factory_crate_ammo", "x": 43, "y": 42, "chance": 80, "repeat": [4, 8] }
       ],
       "place_monster": [
         { "monster": "mon_zombie_soldier", "x": [ 39, 44 ], "y": [ 26, 30 ], "repeat": [ 1, 3 ] },
         { "monster": "mon_zombie", "x": [ 27, 33 ], "y": [ 33, 38 ], "repeat": [ 1, 4 ] },
         { "monster": "mon_zombie_hazmat", "x": [ 38, 44 ], "y": [ 40, 44 ], "repeat": [ 1, 3 ] },
         { "monster": "mon_zombie_cop", "x": [ 26, 32 ], "y": [ 41, 44 ], "repeat": [ 1, 3 ] }
+		
       ],
       "place_vehicles": [
         { "vehicle": "military_cargo_truck", "x": 15, "y": 50, "chance": 80, "rotation": 0 },
@@ -211,13 +246,203 @@
         { "group": "laa_ammo_factory_guns", "x": [ 2, 8 ], "y": [ 2, 6 ], "chance": 50, "repeat": 2 },
         { "group": "laa_ammo_factory_ammunition", "x": [ 15, 21 ], "y": [ 2, 6 ], "chance": 55, "repeat": 3 },
         { "group": "laa_ammo_factory_guns", "x": [ 3, 8 ], "y": [ 15, 20 ], "chance": 55, "repeat": 2 },
-        { "group": "laa_ammo_factory_reloading", "x": [ 15, 21 ], "y": [ 15, 20 ], "chance": 45, "repeat": 3 }
+        { "group": "laa_ammo_factory_reloading", "x": [ 15, 21 ], "y": [ 15, 20 ], "chance": 45, "repeat": 3 },
+		{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 2,
+  "y": 5,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 6,
+  "y": 5,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 18,
+  "y": 5,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 22,
+  "y": 5,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 1,
+  "y": 6,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 4,
+  "y": 6,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 17,
+  "y": 6,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 20,
+  "y": 6,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 3,
+  "y": 8,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 8,
+  "y": 8,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 16,
+  "y": 8,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 21,
+  "y": 8,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 2,
+  "y": 12,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 8,
+  "y": 12,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 16,
+  "y": 12,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 22,
+  "y": 12,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 5,
+  "y": 19,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 6,
+  "y": 19,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 17,
+  "y": 19,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 18,
+  "y": 19,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 5,
+  "y": 20,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 6,
+  "y": 20,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 17,
+  "y": 20,
+  "chance": 80,
+  "repeat": [4, 8]
+},
+{
+  "group": "laa_ammo_factory_crate_ammo",
+  "x": 18,
+  "y": 20,
+  "chance": 80,
+  "repeat": [4, 8]
+}
       ],
       "place_monster": [
-        { "monster": "mon_zombie_soldier", "x": [ 2, 8 ], "y": [ 2, 6 ], "repeat": [ 1, 2 ] },
-        { "monster": "mon_zombie_cop", "x": [ 15, 21 ], "y": [ 2, 6 ], "repeat": [ 1, 2 ] },
-        { "monster": "mon_zombie", "x": [ 15, 21 ], "y": [ 15, 20 ], "repeat": [ 1, 3 ] }
-      ]
+  {
+    "monster": "mon_zombie_soldier",
+    "x": [2, 8],
+    "y": [2, 6],
+    "repeat": [1, 2]
+  },
+  {
+    "monster": "mon_zombie_cop",
+    "x": [15, 21],
+    "y": [2, 6],
+    "repeat": [1, 2]
+  },
+  {
+    "monster": "mon_zombie",
+    "x": [15, 21],
+    "y": [15, 20],
+    "repeat": [1, 3]
+  },
+  {
+    "monster": "mon_ammo_abomination",
+    "x": 11,
+    "y": 21,
+    "chance": 100,
+    "repeat": 1
+  }
+]
     }
   },
   {

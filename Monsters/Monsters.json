@@ -24,5 +24,79 @@
     "death_drops": { "groups": [ [ "robots", 4 ], [ "manhack", 1 ], [ "turret_searchlight", 1 ] ] },
     "death_function": [ "BROKEN" ],
     "extend": { "flags": [ "HIT_AND_RUN", "SEES", "FLIES", "NOHEAD", "ELECTRONIC", "NO_BREATHE", "BIOPROOF", "CAN_BE_ORDERED" ] }
+  },
+  {
+    "type": "monster_attack",
+    "id": "ammo_abomination_slam",
+    "attack_type": "melee",
+    "cooldown": 8,
+    "min_range": 1,
+    "max_range": 1,
+    "move_cost": 150,
+    "damage_max_instance": [
+      {
+        "damage_type": "bash",
+        "amount": 35
+      }
+    ],
+    "effects": [
+      {
+        "id": "stunned",
+        "duration": 3
+      }
+    ],
+    "hit_dmg_u": "The %1$s brings its enormous arm crashing down on your %2$s!",
+    "hit_dmg_npc": "The %1$s slams its enormous arm into <npcname>'s %2$s!",
+    "no_dmg_msg_u": "The %1$s swings its massive arm at you, but misses!",
+    "no_dmg_msg_npc": "The %1$s swings its massive arm at <npcname>, but misses!"
+  },
+  {
+    "type": "MONSTER",
+    "id": "mon_ammo_abomination",
+    "name": "ammunition abomination",
+    "description": "A towering mass of mutated flesh, twisted machinery, and ammunition belts. Its enormous body is covered in thick armored growths, with swollen sacs of unstable biological fluid pulsating beneath its skin. Every movement produces a horrible metallic grinding sound. The creature appears dangerously close to bursting.",
+    "default_faction": "zombie",
+    "species": [ "ZOMBIE" ],
+    "symbol": "Z",
+    "color": "light_red",
+    "volume": "1500 L",
+    "weight": "1500 kg",
+    "material": [ "flesh" ],
+    "phase": "SOLID",
+    "diff": 15,
+    "speed": 75,
+    "hp": 850,
+    "melee_skill": 5,
+    "melee_dice": 5,
+    "melee_dice_sides": 10,
+    "melee_cut": 0,
+    "dodge": 1,
+    "armor_bash": 18,
+    "armor_cut": 24,
+    "armor_bullet": 35,
+    "aggression": 100,
+    "morale": 100,
+    "vision_day": 40,
+    "vision_night": 10,
+    "special_attacks": [
+      {
+        "id": "ammo_abomination_slam",
+        "cooldown": 8
+      }
+    ],
+    "death_function": [ "BOOMER" ],
+    "flags": [
+      "SEES",
+      "HEARS",
+      "SMELLS",
+      "STUMBLES",
+      "BASHES",
+      "DESTROYS",
+      "PUSH_MON",
+      "POISON",
+      "NO_BREATHE",
+      "REVIVES",
+      "ACIDTRAIL"
+    ]
   }
-  ]
+]
